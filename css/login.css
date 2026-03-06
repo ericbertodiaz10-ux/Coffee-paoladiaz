@@ -1,0 +1,321 @@
+:root {
+    --bl: #ffffff;
+    --ne: #252525;
+    --vi: #3b141c;
+    --na: #f3961c;
+    --gc: #f3f4f5;
+    --gr: #cccccc;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+button  { cursor: pointer; border: none; background: none; }
+img     { width: 100%; }
+ul      { list-style: none; }
+a      { text-decoration: none; }
+
+header { 
+    position: fixed;
+    width: 100%;
+    z-index: 5;
+    background-color: var(--vi);
+}
+
+header .navbar { 
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .nav-logo .nav-text {
+    color: var(--bl);
+}
+
+.navbar .nav-menu {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar .nav-menu .nav-link {
+    padding: 10px 18px;
+    color: var(--bl);
+    font-size: large;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+.navbar .nav-menu .nav-link:hover {
+    color: var(--vi);
+    background-color: var(--na);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-login {
+    color: var(--bl);
+    font-size: 1.4rem;
+    padding: 8px 10px;
+    border-radius: 50%;
+    border: 2px solid var(--bl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.nav-login:hover {
+    color: var(--vi);
+    background-color: var(--na);
+    border-color: var(--na);
+}
+.menu-toggle {
+    display: none;
+}
+
+/* 2. Ocultar el label hamburguesa en desktop */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--bl);
+    border-radius: 3px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+
+/* 3. Animacion X cuando el checkbox esta marcado */
+.menu-toggle:checked ~ .nav-menu + .nav-actions .hamburger span:nth-child(1),
+.menu-toggle:checked + .nav-menu + .nav-actions .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle:checked ~ .nav-menu + .nav-actions .hamburger span:nth-child(2),
+.menu-toggle:checked + .nav-menu + .nav-actions .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle:checked ~ .nav-menu + .nav-actions .hamburger span:nth-child(3),
+.menu-toggle:checked + .nav-menu + .nav-actions .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+/* BUTTONS */
+.btn {
+    padding: 12px 28px;
+    border-radius: 50px;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-secondary {
+    background-color: var(--vi);
+    color: var(--bl);
+}
+
+.btn-secondary:hover {
+    background-color: var(--ne);
+    transform: translateY(-2px);
+}
+
+/* SHARED SECTION HEADER */
+.section-header {
+    text-align: center;
+    margin: 60px 0 40px;
+}
+
+.section-title {
+    color: var(--ne);
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.section-line {
+    width: 80px;
+    height: 4px;
+    background-color: var(--na);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+/* 1. CONTENEDOR PRINCIPAL*/
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 76px);
+    background-color: var(--gc);
+}
+/* 2. COLUMNA DEL FORMULARIO */
+.auth-left {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    width:100%;
+    
+}
+
+
+
+/* 3. TARJETA BLANCA */
+.auth-card {
+    background-color:var(--bl);
+    padding:40px;
+    border-radius:16px;
+    width:100%;
+    max-width:500px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    margin:auto;
+}
+
+
+
+/* 4. ÍCONO DE USUARIO */
+.auth-icon {
+    text-align:center;
+    font-size:3rem;
+    color:var(--vi);
+    margin-bottom:10px;
+}
+
+/* 4b. TÍTULO "Bienvenido de vuelta" */
+.auth-title {
+    text-align:center;
+    color:var(--ne);
+    margin-bottom:30px;
+    font-size:1.6rem;
+}
+
+
+
+/* 5. CAMPOS DEL FORMULARIO */
+.auth-form .form-group {
+    margin-bottom:20px;
+}
+
+.auth-form .form-control {
+    width:100%;
+    padding:12px 15px;
+    border-radius:8px;
+    font-size:0.95rem;
+    outline:none;
+    border:1px solid var(--gr);
+    transition:border-color 0.2s;
+}
+
+.auth-form .form-control:focus {
+    border-color:var(--vi);
+}
+
+
+
+/* 6. FILA RECORDARME + ¿OLVIDASTE? */
+.auth-options {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:0.9rem;
+}
+
+.auth-link {
+    color:var(--na);
+    text-decoration:none;
+    font-weight:600;
+}
+.auth-link:hover {
+    text-decoration:underline;
+}
+
+
+
+/* 7. SECCIÓN "CONTINÚA CON" */
+.social-login {
+    margin-top:30px;
+    text-align:center;
+}
+
+.social-login p {
+    color:var(--gr);
+    margin-bottom:15px;
+    position:relative;
+}
+
+/* Las dos líneas a los lados del texto */
+.social-login p::before,
+.social-login p::after {
+    content:    '';
+    position:absolute;
+    top:50%;
+    width:30%;
+    height:1px;
+    background-color: var(--gr);
+   
+}
+.social-login p::before { left:  0; }
+.social-login p::after  { right: 0; }
+
+
+
+/* 8. BOTONES GOOGLE Y FACEBOOK */
+.social-buttons {
+    display:flex;
+    gap:15px;
+}
+
+.btn-social {
+    flex:1;
+    padding:10px;
+    border: 1px solid var(--gr);
+    border-radius:8px;
+   background-color: var(--bl);
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    font-family:'Poppins', sans-serif;
+    font-weight:600;
+    transition:background-color 0.3s;
+}
+.btn-social:hover {
+    background-color:var(--gc);
+}
+
+/* 9. PIE — ¿No tienes cuenta? */
+.auth-footer {
+    text-align:center;
+    margin-top:30px;
+    font-size:0.95rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;      /* Espacio entre el pocillo y la palabra Coffee */
+    color: white;    /* Hace que tanto el icono como el texto sean blancos */
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo i {
+    font-size: 1.8rem; /* Tamaño del pocillo */
+}

@@ -1,0 +1,175 @@
+/* --- Reseteo y Configuración General --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif; /* Usamos fuentes estándar del sistema */
+}
+
+body {
+    background-color: #30191E; /* Color de fondo café oscuro de la cabecera */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Cabecera (Navbar) - Estilo Oscuro Exacto --- */
+.navbar {
+    background-color: #4e0515; /* Café oscuro */
+    color: #FFFFFF; /* Texto blanco */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    width: 100%;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* --- Sección de Contacto (Cuerpo) --- */
+.contact-section {
+    flex-grow: 1; /* Ocupa el espacio restante */
+    background-color: #FFFFFF; /* Fondo de la sección de contacto: Blanco */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Empieza arriba */
+    padding-top: 50px; /* Separación de la cabecera */
+    padding-bottom: 50px;
+}
+
+.contact-card {
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+/* Título Principal */
+.main-title {
+    color: #000000; /* Negro exacto */
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Línea Decorativa Dorada */
+.decorative-line {
+    width: 230px;
+    height: 3px;
+    background-color: #BB9D70; /* Dorado café claro */
+    margin: 0 auto 50px auto;
+}
+
+/* --- Grid de Contenido --- */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 50px;
+    text-align: left;
+}
+
+/* Columna de Información (Izquierda) */
+.info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #8A8A8A; /* Texto gris medio */
+    font-size: 0.95rem;
+}
+
+.info-column p {
+    display: flex;
+    align-items: center;
+    line-height: 1.6;
+}
+
+.info-column i {
+    color: #8A8A8A; /* Iconos del mismo gris */
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Columna del Formulario (Derecha) */
+.form-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-column input,
+.form-column textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #DCDCDC; /* Fondo gris claro exacto */
+    border: none;
+    border-radius: 20px; /* Bordes muy redondeados */
+    color: #333;
+    font-size: 0.9rem;
+}
+
+/* Color del placeholder */
+.form-column input::placeholder,
+.form-column textarea::placeholder {
+    color: #8A8A8A; /* Gris medio para placeholder */
+}
+
+/* Botón "Enviar" con color original */
+.form-column button {
+    background-color: #30191E; /* Mismo café oscuro de la cabecera */
+    color: #FFFFFF; /* Texto blanco */
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.form-column button:hover {
+    background-color: #4a2930; /* Un café un poco más claro al pasar el ratón */
+}
+
+/* --- Responsividad para Móviles --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+    .main-title {
+        font-size: 2.2rem;
+    }
+    .grid-container {
+        grid-template-columns: 1fr; /* Una columna en móvil */
+        gap: 30px;
+    }
+}

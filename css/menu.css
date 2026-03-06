@@ -1,0 +1,163 @@
+:root {
+    --vino-fondo: #2e1d1d;       /* Fondo oscuro detrás de las cards */
+    --vino-header: #3b141c;      /* Color del header y cards */
+    --dorado-detalle: #c49548;   /* El color ocre de los botones y línea del título */
+    --blanco: #ffffff;
+    /* Gradiente exacto de image_703725.png */
+    --gradiente-card: linear-gradient(to right, #3b141c, #5c1f2a, #7a2d3b); 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--vino-fondo); /* */
+    color: var(--blanco);
+    font-family: sans-serif;
+}
+
+/* 2. Header y Navegación (image_7a9fef.png) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: var(--vino-header);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: var(--blanco);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-link {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* El hover que pediste con naranja fuerte (image_7a9fef.png) */
+.nav-link:hover {
+    color: var(--vino-header);
+    background-color: #e2750f; /* Naranja fuerte de tu imagen de código */
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+/* 3. Título MENU (image_70203e.png) */
+.menu-title-container {
+    text-align: center;
+    padding-top: 140px;
+    margin-bottom: 50px;
+}
+
+.menu-title-container h1 {
+    font-size: 3.5rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    display: inline-block;
+    position: relative;
+}
+
+/* Línea dorada debajo del título */
+.menu-title-container h1::after {
+    content: "";
+    display: block;
+    width: 80%;
+    height: 3px;
+    background-color: var(--dorado-detalle);
+    margin: 10px auto 0;
+}
+
+/* 4. Contenedor y Cards (image_703725.png) */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.ecard {
+    background: var(--gradiente-card); /* */
+    border-radius: 20px;
+    width: 320px;
+    padding: 30px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.ecard:hover {
+    transform: scale(1.05); /* */
+}
+
+.ecard img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+.contenido h2 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.contenido p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+/* 5. Botones Dorados (image_70203e.png) */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btncomprar, .detalle {
+    background-color: var(--dorado-detalle); /* Color ocre de la imagen */
+    color: #1a0b0b;
+    border: none;
+    padding: 8px 22px;
+    border-radius: 12px; /* Bordes ligeramente redondeados */
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;      /* Espacio entre el pocillo y la palabra Coffee */
+    color: white;    /* Hace que tanto el icono como el texto sean blancos */
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo i {
+    font-size: 1.8rem; /* Tamaño del pocillo */
+}

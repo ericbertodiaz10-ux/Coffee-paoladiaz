@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+       <header>
+    <nav class="navbar">
+
+        <div class="nav-logo">
+            <span class="nav-text"> Coffee</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="menu.html" class="nav-link">Menu</a></li>
+            <li><a href="galeria.html" class="nav-link">Galeria</a></li>
+            <li><a href="contactenos.html" class="nav-link">Contactenos</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="login.html" class="nav-login">
+                <i class="fas fa-user"></i>
+            </a>
+        </div>
+
+    </nav>
+</header>
+        <!-- LOGIN CONTENT -->
+    <main class="auth-container">
+        <!-- Izquierda: Formulario -->
+        <div class="auth-left">
+            <div class="auth-card">
+                <div class="auth-icon">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <h2 class="auth-title">Bienvenido de vuelta</h2>
+
+                 <form class="auth-form" action="login.php" method="POST">
+
+    <div class="form-group">
+        <input type="email" name="email" placeholder="Correo electrónico" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+        <input type="password" name="password" placeholder="Contraseña" class="form-control" required>
+    </div>
+
+    <div class="auth-options">
+        <label><input type="checkbox" name="remember"> Recordarme</label>
+        <a href="#" class="auth-link">¿Olvidaste la contraseña?</a>
+    </div>
+
+    <div style="text-align: center;">
+        <button type="submit" class="btn btn-secondary">Iniciar sesión</button>
+    </div>
+
+</form>
+
+                <div class="social-login">
+                    <p>Continua con</p>
+                    <div class="social-buttons">
+                        <button class="btn-social">
+                            <i class="fab fa-google" style="color: #DB4437;"></i> Google
+                        </button>
+                        <button class="btn-social">
+                            <i class="fab fa-facebook-f" style="color: #4267B2;"></i> Facebook
+                        </button>
+                    </div>
+                </div>
+                <div class="auth-footer">
+                    ¿No tienes cuenta? <a href="registro.html" class="auth-link">Registrate aqui</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

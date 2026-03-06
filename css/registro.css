@@ -1,0 +1,192 @@
+:root {
+    --vi: #3b141c;       /* Vino (image_7a9bd0.png) */
+    --na: #e2750f;       /* Naranja (image_7a9fef.png) */
+    --bl: #ffffff;       /* Blanco */
+    --ne: #1a1a1a;       /* Negro/Oscuro */
+    --gr: #cccccc;       /* Gris para bordes */
+    --gc: #f4f4f4;       /* Gris claro para fondo externo */
+}
+
+
+.auth-container {
+    display:            flex;
+    justify-content:   center;
+    align-items:       center;
+    min-height:        calc(100vh - 76px);
+    background-color:  var(--gc);
+}
+
+
+
+/* 2. COLUMNA DEL FORMULARIO (mismo que login) */
+.auth-left {
+    display:            flex;
+    justify-content:   center;
+    align-items:       center;
+    padding:           20px;
+    width:             100%;
+}
+
+
+
+/* 3. TARJETA — más ancha que el login (600px) */
+.auth-card {
+    background-color:  var(--bl);
+    padding: 40px;
+    border-radius:16px;
+    width: 100%;
+    max-width: 600px;   
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin:auto;
+}
+
+
+
+/* 4. ÍCONO Y TÍTULO (mismo que login) */
+.auth-icon {
+    text-align:    center;
+    font-size:     3rem;
+    color:         var(--vi);
+    margin-bottom: 10px;
+}
+
+.auth-title {
+    text-align:    center;
+    color:         var(--ne);
+    margin-bottom: 30px;
+    font-size:     1.6rem;
+}
+
+
+
+/* 5. CAMPOS DEL FORMULARIO (mismo que login) */
+.auth-form .form-group {
+    margin-bottom: 20px;
+}
+.auth-form .form-control {
+    width:         100%;
+    padding:       12px 15px;
+    border-radius: 8px;
+    border:        1px solid var(--gr);
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--na); /* Naranja exacto */
+    color: var(--vi);            /* Texto vino */
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-form button:hover {
+    background-color: var(--vi);
+    color: var(--bl);
+    transform: translateY(-2px);
+}
+
+
+
+/* 6. OPCIONES + ENLACE (mismo que login) */
+.auth-options {
+    display:          flex;
+    justify-content:  space-between;
+    align-items:      center;
+    margin-bottom:    25px;
+    font-size:        0.9rem;
+}
+
+.auth-link {
+    color:           var(--na);
+    text-decoration: none;
+    font-weight:      600;
+}
+
+.auth-footer {
+    text-align:  center;
+    margin-top:  30px;
+    font-size:   0.95rem;
+}
+
+
+
+/* ══════════════════════════════
+   7. REGISTRO-GRID ← NUEVO 🆕
+   Esto SÍ es exclusivo del registro
+══════════════════════════════ */
+.registro-grid {
+    display:                 grid;
+    grid-template-columns:   1fr 1fr;
+    gap:                     12px;
+    margin-bottom:           20px;
+}
+
+/* --- Estilos del Header --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #3b141c; /* Color vino exacto */
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Ocultar el checkbox feo que se ve en tu captura */
+#menu-toggle {
+    display: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none; /* Quita el subrayado azul */
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+/* Hover: Fondo naranja, letra vino como en tu código */
+.nav-link:hover {
+    background-color: #e2750f; 
+    color: #3b141c;
+    border-radius: 4px;
+}
+
+/* --- Estilo del Carrito --- */
+.carrito {
+    position: relative;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+#contador {
+    position: absolute;
+    top: -10px;
+    right: -12px;
+    background-color: #e2750f;
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}

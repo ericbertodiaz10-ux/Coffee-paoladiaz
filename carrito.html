@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop - Tu Carrito</title>
+    <link rel="stylesheet" href="/css/carrito.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="cart-page">
+        <header class="cart-header">
+            <h1>Tu carrito</h1>
+            <p>Revisa tus productos antes de finalizar la compra</p>
+        </header>
+
+        <div class="cart-layout">
+            <section class="cart-status">
+                <div class="empty-card">
+                    <h2>Tu carrito esta vacio</h2>
+                    <p>¡Descubre productos increíbles y realiza tu compra!</p>
+                    <button class="btn-primary"><i class="fas fa-search"></i> Explorar productos</button>
+                </div>
+            </section>
+
+            <aside class="checkout-sidebar">
+                <div class="summary-card">
+                    <h3>Resumen del pedido</h3>
+                    <div class="price-row"><span>Subtotal</span> <span>$0</span></div>
+                    <div class="price-row"><span>Envío</span> <span class="free">Gratis</span></div>
+                    <div class="total-badge">
+                        <span>Total</span> <span>$0</span>
+                    </div>
+
+                    <hr class="divider">
+
+                    <h4>Información de envío</h4>
+                    <form class="checkout-form">
+                        <label>Dirección completa</label>
+                        <input type="text" placeholder="Ej: Calle 123 #45-67">
+                        
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Ciudad</label>
+                                <input type="text" placeholder="Bogotá">
+                            </div>
+                            <div class="input-group">
+                                <label>Código postal</label>
+                                <input type="text" placeholder="110111">
+                            </div>
+                        </div>
+
+                        <label>Método de pago</label>
+                        <input type="text" placeholder="Efectivo contra entrega" readonly>
+
+                        <button type="submit" class="btn-checkout">Finalizar Compra</button>
+                    </form>
+
+                    <ul class="trust-list">
+                        <li><i class="fas fa-shield-alt"></i> Compra segura y protegida</li>
+                        <li><i class="fas fa-truck"></i> Envío gratis en compras + 100.000$</li>
+                        <li><i class="fas fa-headset"></i> Atención al cliente 24/7</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>
